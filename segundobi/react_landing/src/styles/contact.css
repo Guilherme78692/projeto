@@ -1,0 +1,70 @@
+#contact {
+  padding-block: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-header {
+  text-align: center;
+  display: grid;
+  gap: .75rem;
+}
+
+.contact-header .kicker {
+  color: var(--primary-color);
+  font-weight: var(--fw-bold);
+  font-size: .9rem;
+}
+
+.contact-header h2 {
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  color: var(--text-color);
+}
+
+.contact-header .sub {
+  color: var(--second-text-color);
+  max-width: 680px;
+  margin-inline: auto;
+  line-height: 1.6;
+}
+
+.contact-form {
+  display: grid;
+  gap: .8rem;
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #e6e7eb;
+  border-radius: 12px;
+  padding: .95rem 1rem;
+  font: inherit;
+  color: var(--text-color);
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-color) 20%, transparent);
+}
+
+.contact-form .center {
+  display: flex;
+  justify-content: center;
+  margin-top: .5rem;
+}
+
+/* acessibilidade - esconder label visual sem tirar do leitor de tela */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}

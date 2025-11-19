@@ -1,0 +1,50 @@
+/* Wrapper do header */
+.header-container {
+  width: 100%;
+  background: var(--bg-color);
+  border-bottom: 1px solid #f3f3f3;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.nav-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: 1.5rem;
+  height: 5rem;
+  display: flex;
+  align-items: center;         /* 🔧 garante alinhamento vertical */
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* lista central */
+.menu-list {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* bloco à direita (Entrar + botão) */
+.nav-actions {
+  display: flex;
+  align-items: center;         /* 🔧 alinha verticalmente */
+  gap: 1.25rem;                /* 🔧 espaço entre 'Entrar' e o botão */
+}
+
+.menu-login {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: var(--fs-base);
+  text-decoration: none;
+}
+.menu-login:hover { color: var(--second-text-color); }
+
+/* mobile */
+@media (max-width: 1280px) {
+  .menu-list { display: none; }
+}

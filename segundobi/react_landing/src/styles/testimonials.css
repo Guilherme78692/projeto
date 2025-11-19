@@ -1,0 +1,151 @@
+/* =============================
+   TESTIMONIALS - BellaPizza 🍕
+   ============================= */
+
+#testimonials {
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #f1efc9eb 0%,
+    #f1efc9eb 15%
+    );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 4rem;
+  gap: 2rem;
+}
+
+/* Header centralizado */
+#testimonials > header {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-inline: 2rem;
+  align-items: center;
+  max-width: 48rem;
+}
+
+#testimonials > header span p.desktop-only {
+  color: var(--primary-color);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-sm);
+  letter-spacing: .02em;
+}
+
+#testimonials > header h2 {
+  font-weight: var(--fw-bold);
+  color: var(--text-color);
+}
+
+#testimonials > header p {
+  color: var(--second-text-color);
+}
+
+/* Faixa/carrossel */
+#testimonials .carousel {
+  display: flex;
+  width: 88%;
+  overflow: hidden;
+}
+
+/* Pausa a animação ao passar o mouse */
+#testimonials .carousel:hover .carousel-content {
+  animation-play-state: paused;
+  cursor: pointer;
+}
+
+/* Linha rolante de cards */
+#testimonials .carousel-content {
+  display: flex;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+  animation: swipe 30000ms linear infinite;
+}
+
+/* Card do depoimento */
+#testimonials .carousel-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 18rem;
+  background: var(--bg-color);
+  border-radius: .5rem;
+  padding: 1.625rem;
+  text-align: center;
+  gap: 1rem;
+  box-shadow: rgba(16, 24, 40, .08) 0 6px 20px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+#testimonials .carousel-card:hover {
+  transform: translateY(-4px);
+  box-shadow: rgba(16, 24, 40, .12) 0 10px 28px;
+}
+
+/* Foto circular */
+#testimonials .carousel-card > img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Texto do depoimento */
+#testimonials .carousel-card .testimony p {
+  width: 90%;
+  margin: 0 auto;
+  color: var(--second-text-color);
+  line-height: 1.5;
+}
+
+/* Estrelas de avaliação */
+#testimonials .carousel-card .rating {
+  display: flex;
+  gap: .25rem;
+  margin-top: .25rem;
+}
+
+/* Nome e cargo */
+#testimonials .carousel-card .names {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  display: grid;
+  gap: .25rem;
+}
+
+#testimonials .carousel-card .names :first-child {
+  color: var(--text-color);
+  font-size: var(--fs-base);
+}
+
+/* Animação de deslize contínuo */
+@keyframes swipe {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Responsivo (desktop) */
+@media (width >= 580px) {
+  #testimonials {
+    gap: 5rem;
+  }
+
+  #testimonials > header p {
+    width: 60%;
+  }
+
+  #testimonials .carousel {
+    width: 62%;
+  }
+
+  #testimonials .carousel-card {
+    min-width: 30rem;
+    min-height: 26.875rem;
+  }
+
+  #testimonials .carousel-card .testimony p {
+    width: 80%;
+  }
+}

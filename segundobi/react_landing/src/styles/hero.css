@@ -1,0 +1,104 @@
+/* =============================
+   HERO SECTION - BellaPizza 🍕
+   ============================= */
+
+/* Container do hero */
+#hero {
+  background: var(--light-gray);
+  border-top: 0.125rem solid #e4e4e4;
+  min-height: 75vh;
+  display: flex;
+  position: relative;
+}
+
+/* ✅ Elementos decorativos só com CSS */
+#hero::before,
+#hero::after {
+  content: "";
+  position: absolute;
+  top: 6rem;
+  width: 220px;
+  height: 220px;
+  border-radius: 2rem;
+  opacity: 0.5;
+}
+
+#hero::before {
+  left: -40px;
+  background: #f59e0b; /* laranja */
+}
+
+#hero::after {
+  right: -40px;
+  background: #fecaca; /* amarelo/rosado claro */
+}
+
+/* Conteúdo principal do hero */
+#hero .content {
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  text-align: center;
+  gap: 2.5rem; /* mais espaçamento entre os elementos */
+  padding-top: 3rem;
+  align-items: center;
+}
+
+/* Título e textos */
+#hero h1 {
+  font-family: var(--ff-sans);
+  font-weight: var(--fw-bold);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--text-color);
+}
+
+#hero p {
+  color: var(--second-text-color);
+  max-width: 600px;
+}
+
+/* ============================
+   Centralização dos botões
+   ============================ */
+#hero .content > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem; /* Espaço entre os botões */
+  margin-top: 1rem;
+  margin-bottom: 5%;
+}
+
+/* ============================
+   Hover suave nos botões 🍕
+   ============================ */
+button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(255, 99, 71, 0.3);
+}
+
+/* ============================
+   Responsividade
+   ============================ */
+@media (width >= 1280px) {
+  #hero {
+    background: var(--bg-color);
+    border-top: none;
+    min-height: 82vh;
+  }
+
+  /* aumenta os blocos decorativos */
+  #hero::before,
+  #hero::after {
+    width: 320px;
+    height: 320px;
+    top: 4rem;
+  }
+}
