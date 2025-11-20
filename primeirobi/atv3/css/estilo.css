@@ -1,0 +1,103 @@
+/* 1) RESET do box model (primeira regra) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2) Corpo com cor de fundo suave */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  background: #f6f8fb; /* fundo suave */
+  line-height: 1.7;
+}
+
+/* Opcional: dar um respiro geral nas seções principais */
+header, main, footer {
+  padding: 1rem;
+}
+
+/* 3) ARTICLE como "card" centralizado, sem encostar nas bordas */
+main {
+  padding-inline: 1rem; /* evita encostar nas bordas da tela em telas pequenas */
+}
+main > article {
+  background: #fff;
+  max-width: 760px;          /* largura máxima do card */
+  margin: 2rem auto;         /* centraliza horizontalmente e dá espaço vertical */
+  padding: 1.25rem 1.5rem;   /* respiro interno (padding) */
+  border: 1px solid #e6e6ea; /* borda sutil */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06); /* leve destaque de card */
+}
+
+/* 4) Tipografia: diferenciar título e parágrafos */
+article h2 {
+  margin: 0 0 .25rem 0;
+  font-size: clamp(1.6rem, 2.5vw + 1rem, 2.25rem);
+  color: #1f6f8b; /* cor diferente do texto */
+}
+article time {
+  color: #666;
+  font-size: .95rem;
+}
+article p {
+  margin: 1rem 0;
+}
+
+/* Imagem responsiva dentro do card */
+article figure {
+  margin: 1.25rem 0;
+}
+article figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+article figcaption {
+  color: #555;
+  font-size: .95rem;
+  margin-top: .5rem;
+}
+
+/* 5) Navegação: links sem sublinhado e com feedback :hover */
+nav ul {
+  list-style: none;
+  margin: .5rem 0 0 0;
+  padding: 0;
+  display: flex;
+  gap: .75rem;
+  flex-wrap: wrap;
+}
+nav a {
+  text-decoration: none;        /* remove sublinhado padrão */
+  color: #1f6f8b;
+  padding: .5rem .75rem;
+  border-radius: 8px;
+  transition: background-color .2s ease, color .2s ease, text-decoration-color .2s ease;
+}
+nav a:hover,
+nav a:focus {
+  background: rgba(31, 111, 139, .10); /* feedback visual claro */
+  text-decoration: underline;          /* aparece o sublinhado no hover/focus */
+  text-decoration-color: #1f6f8b;
+  outline: none;
+}
+
+/* (Opcional) Dá uma organizada na barra lateral sem fugir do enunciado */
+main > aside {
+  max-width: 760px;
+  margin: 0 auto 2.5rem;
+  padding: 0 1.5rem;
+}
+main > aside h3 {
+  margin-bottom: .5rem;
+}
+main > aside ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}

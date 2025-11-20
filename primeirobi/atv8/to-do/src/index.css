@@ -1,0 +1,93 @@
+* { box-sizing: border-box; }
+:root {
+  --bg: #f7f7fb;
+  --fg: #222;
+  --primary: #007bff;
+  --primary-hover: #005fc7;
+  --card: #ffffff;
+  --muted: #ddd;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+.container {
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  color: var(--fg);
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  outline: none;
+}
+
+.input-area input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0,123,255,.15);
+}
+
+.input-area button {
+  padding: 10px 14px;
+  border: 0;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.input-area button:hover { background: var(--primary-hover); }
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  margin: 8px 0;
+  background: var(--card);
+  border: 1px solid var(--muted);
+  border-radius: 8px;
+}
+
+.task-item span {
+  flex: 1;
+  word-break: break-word;
+}
+
+.remove-btn {
+  border: 0;
+  background: #ff4d4f;
+  color: #fff;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remove-btn:hover { filter: brightness(0.95); }

@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; padding: 20px; }
+h1 { margin-bottom: 12px; color:#222; }
+.input-area { display: flex; gap: 8px; margin-bottom: 16px; }
+#taskInput { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+#addButton { padding: 8px 12px; border: 0; background:#007bff; color:#fff; border-radius: 4px; cursor:pointer; }
+#addButton:hover { background:#005fc7; }
+#taskList { list-style: none; padding: 0; margin: 0; }
+#taskList li { padding: 10px; margin: 6px 0; background:#f5f5f5; border:1px solid #ddd; border-radius: 6px; cursor:pointer; }
+#taskList li:hover { background:#ffe7e7; }
