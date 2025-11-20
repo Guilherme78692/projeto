@@ -188,7 +188,6 @@ export default function Home() {
         </header>
 
         <section className="even-columns">
-          {/* Card 1 */}
           <div className="card">
             <span>
               <img src={Award} alt="Pizza artesanal" width={64} height={64} />
@@ -203,7 +202,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Card 2 */}
           <div className="card">
             <span>
               <img src={Delivery} alt="Entrega rápida" width={64} height={64} />
@@ -218,7 +216,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Card 3 */}
           <div className="card">
             <span>
               <img src={Fresh} alt="Ingredientes frescos" width={64} height={64} />
@@ -344,7 +341,6 @@ export default function Home() {
         </header>
 
         <section className="even-columns gap-1.5">
-          {/* Card - Promo 1 */}
           <div className="pricing-card">
             <span className="plan">
               <h3>Margherita - Média</h3>
@@ -441,7 +437,6 @@ export default function Home() {
         </section>
       </section>
 
-{/* ========== DEMO FETCH API (Parte 5) ========== */}
 <section id="api-demo" className="container api-demo">
   <header>
     <h3>Faça login</h3>
@@ -489,7 +484,6 @@ export default function Home() {
 </section>
 
 
-      {/* ========== CONTATO (novo) ========== */}
       <section id="contact" className="container contact">
         <header className="contact-header">
           <p className="kicker">Envie sua dúvida</p>
@@ -527,13 +521,11 @@ export default function Home() {
         </form>
       </section>
 
-      {/* ========== RODAPÉ (novo) ========== */}
       <footer id="footer">
         <div className="container footer-grid">
           <section className="brand-col">
             <img src={FooterLogo} alt="BellaPizza Logo" className="footer-logo" />
             <div className="social">
-              {/* Instagram */}
               <a aria-label="Instagram" href="#" title="Instagram">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                   <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="2"/>
@@ -541,14 +533,12 @@ export default function Home() {
                   <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/>
                 </svg>
               </a>
-              {/* Facebook */}
               <a aria-label="Facebook" href="#" title="Facebook">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                   <path d="M15 8h-2c-.6 0-1 .4-1 1v2h3l-.5 3h-2.5v7h-3v-7H6v-3h3V9a4 4 0 0 1 4-4h2v3z"
                         fill="currentColor"/>
                 </svg>
               </a>
-              {/* YouTube */}
               <a aria-label="YouTube" href="#" title="YouTube">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
                   <path d="M22 12s0-3.5-.45-5a3 3 0 0 0-2.1-2.1C18.95 4.5 12 4.5 12 4.5s-6.95 0-7.45.4A3 3 0 0 0 2.45 7C2 8.5 2 12 2 12s0 3.5.45 5a3 3 0 0 0 2.1 2.1c.5.4 7.45.4 7.45.4s6.95 0 7.45-.4A3 3 0 0 0 21.55 17c.45-1.5.45-5 .45-5Z"
